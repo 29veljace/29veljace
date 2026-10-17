@@ -36,5 +36,9 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 </p>
 
+
+### GitFut Card
+[![My GitFut card](https://gitfut.com/29veljace.png)](https://gitfut.com/29veljace)
+
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/29veljace">29veljace</a></i></p>
